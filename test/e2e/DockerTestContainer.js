@@ -10,7 +10,7 @@ const __dirname = path.dirname(__filename);
 const dockerFile = path.join(__dirname, "Dockerfile");
 const contextPath = path.join(__dirname, "../..");
 
-const nodeVersion = process.env.NODE_VERSION || "lts";
+const nodeVersion = process.env.NODE_VERSION || "26.15.1";
 const npmVersion = process.env.NPM_VERSION || "latest";
 const yarnVersion = process.env.YARN_VERSION || "latest";
 const pnpmVersion = process.env.PNPM_VERSION || "latest";

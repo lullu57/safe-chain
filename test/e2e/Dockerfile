@@ -21,7 +21,7 @@ RUN npm pack
 FROM buildpack-deps:trixie
 
 # Package manager version arguments with defaults
-ARG NODE_VERSION=latest
+ARG NODE_VERSION=26.15.1
 ARG NPM_VERSION=latest
 ARG YARN_VERSION=latest
 ARG PNPM_VERSION=latest
